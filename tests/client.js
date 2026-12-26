@@ -3,7 +3,9 @@
 const { spawn } = require('child_process');
 const path = require('path');
 
-const SERVER_PATH = path.resolve(__dirname, '..', 'src', 'server.js');
+const SERVER_PATH = process.env.HUNCROW_UTS_TEST_SERVER
+  ? path.resolve(process.env.HUNCROW_UTS_TEST_SERVER)
+  : path.resolve(__dirname, '..', 'src', 'server.js');
 
 class LspTestClient {
   constructor(options = {}) {

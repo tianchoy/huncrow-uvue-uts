@@ -1,0 +1,111 @@
+{
+  "UVue SFC scaffold": {
+    "scope": "uvue",
+    "prefix": "uvue",
+    "body": [
+      "<template>",
+      "\t<view class=\"${1:container}\">",
+      "\t\t$0",
+      "\t</view>",
+      "</template>",
+      "",
+      "<script setup lang=\"uts\">",
+      "",
+      "</script>",
+      "",
+      "<style>",
+      "\t.${1:container} {",
+      "\t}",
+      "</style>"
+    ],
+    "description": "uni-app x UVue 单文件组件骨架"
+  },
+  "UVue <script setup lang=uts>": {
+    "scope": "uvue",
+    "prefix": "uvuescript",
+    "body": [
+      "<script setup lang=\"uts\">",
+      "\t$0",
+      "</script>"
+    ],
+    "description": "UVue script setup 块"
+  },
+  "UVue <style>": {
+    "scope": "uvue",
+    "prefix": "uvuestyle",
+    "body": [
+      "<style>",
+      "\t$0",
+      "</style>"
+    ],
+    "description": "UVue style 块"
+  },
+  "UVue v-for": {
+    "scope": "uvue",
+    "prefix": "uvfor",
+    "body": [
+      "<view v-for=\"(${1:item}, ${2:index}) in ${3:list}\" :key=\"${2:index}\">",
+      "\t$0",
+      "</view>"
+    ],
+    "description": "UVue 列表渲染"
+  },
+  "UVue v-if": {
+    "scope": "uvue",
+    "prefix": "uvif",
+    "body": [
+      "<view v-if=\"${1:condition}\">",
+      "\t$0",
+      "</view>"
+    ],
+    "description": "UVue 条件渲染"
+  },
+  "UVue template interpolation": {
+    "scope": "uvue",
+    "prefix": "uinterp",
+    "body": "{{ $0 }}",
+    "description": "UVue 模板插值表达式"
+  },
+  "UVue defineProps": {
+    "scope": "uvue",
+    "prefix": "uprobs",
+    "body": [
+      "const props = defineProps<{",
+      "\t${1:title}: ${2:string}",
+      "\t$0",
+      "}>()"
+    ],
+    "description": "UVue script setup 定义 props"
+  },
+  "UVue defineEmits": {
+    "scope": "uvue",
+    "prefix": "uemits",
+    "body": [
+      "const emit = defineEmits<{",
+      "\t${1:change}: [value: ${2:string}]",
+      "\t$0",
+      "}>()"
+    ],
+    "description": "UVue script setup 定义 emits"
+  },
+  "UVue onLoad lifecycle": {
+    "scope": "uvue",
+    "prefix": "uonload",
+    "body": [
+      "onLoad((options) => {",
+      "\t$0",
+      "})"
+    ],
+    "description": "uni-app x 页面加载生命周期"
+  },
+  "UVue template conditional compilation": {
+    "scope": "uvue",
+    "prefix": "uifdef",
+    "body": [
+      "<!-- #ifdef ${1:APP-ANDROID} -->",
+      "\t$0",
+      "<!-- #endif -->"
+    ],
+    "description": "UVue 模板条件编译块"
+  }
+}

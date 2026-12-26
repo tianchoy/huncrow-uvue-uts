@@ -1,0 +1,135 @@
+{
+  "UTS conditional compilation (APP-ANDROID)": {
+    "scope": "uts",
+    "prefix": "ifdef-android",
+    "body": [
+      "// #ifdef APP-ANDROID",
+      "$0",
+      "// #endif"
+    ],
+    "description": "UTS Android 平台条件编译块"
+  },
+  "UTS conditional compilation (APP-IOS)": {
+    "scope": "uts",
+    "prefix": "ifdef-ios",
+    "body": [
+      "// #ifdef APP-IOS",
+      "$0",
+      "// #endif"
+    ],
+    "description": "UTS iOS 平台条件编译块"
+  },
+  "UTS conditional compilation (APP-HARMONY)": {
+    "scope": "uts",
+    "prefix": "ifdef-harmony",
+    "body": [
+      "// #ifdef APP-HARMONY",
+      "$0",
+      "// #endif"
+    ],
+    "description": "UTS HarmonyOS 平台条件编译块"
+  },
+  "UTS export function": {
+    "scope": "uts",
+    "prefix": "utsfn",
+    "body": [
+      "export function ${1:name}(${2:args}): ${3:void} {",
+      "\t$0",
+      "}"
+    ],
+    "description": "导出 UTS 函数"
+  },
+  "UTS export interface": {
+    "scope": "uts",
+    "prefix": "utsiface",
+    "body": [
+      "export interface ${1:Name} {",
+      "\t${2:key}: ${3:string}",
+      "\t$0",
+      "}"
+    ],
+    "description": "导出 UTS 接口"
+  },
+  "UTSJSONObject literal": {
+    "scope": "uts",
+    "prefix": "utsjson",
+    "body": [
+      "const ${1:obj} = new UTSJSONObject({",
+      "\t${2:key}: ${3:value}",
+      "\t$0",
+      "})"
+    ],
+    "description": "创建 UTSJSONObject 对象"
+  },
+  "uni.showToast": {
+    "scope": "uts",
+    "prefix": "utoast",
+    "body": [
+      "uni.showToast({",
+      "\ttitle: '${1:提示}',",
+      "\ticon: '${2:none}'",
+      "\t$0",
+      "})"
+    ],
+    "description": "uni-app 轻提示"
+  },
+  "uni.request": {
+    "scope": "uts",
+    "prefix": "ureq",
+    "body": [
+      "uni.request({",
+      "\turl: '${1:https://example.com}',",
+      "\tmethod: '${2:GET}',",
+      "\tsuccess: (res) => {",
+      "\t\t$0",
+      "\t}",
+      "})"
+    ],
+    "description": "uni-app 网络请求"
+  },
+  "uni.navigateTo": {
+    "scope": "uts",
+    "prefix": "unav",
+    "body": [
+      "uni.navigateTo({",
+      "\turl: '/pages/${1:index}/${2:index}'",
+      "\t$0",
+      "})"
+    ],
+    "description": "uni-app 页面跳转"
+  },
+  "UTS Android import": {
+    "scope": "uts",
+    "prefix": "utsandroid",
+    "body": [
+      "// #ifdef APP-ANDROID",
+      "import ${1:Context} from '${2:android.content.Context}'",
+      "// #endif",
+      "$0"
+    ],
+    "description": "UTS 引入 Android 原生类"
+  },
+  "UTS iOS import": {
+    "scope": "uts",
+    "prefix": "utsios",
+    "body": [
+      "// #ifdef APP-IOS",
+      "import ${1:UIApplication} from '${2:UIKit}'",
+      "// #endif",
+      "$0"
+    ],
+    "description": "UTS 引入 iOS 原生类"
+  },
+  "UTS native plugin method": {
+    "scope": "uts",
+    "prefix": "utsplugin",
+    "body": [
+      "export function ${1:methodName}(${2:options}: ${3:UTSJSONObject}): ${4:void} {",
+      "\t// #ifdef APP-ANDROID",
+      "\t$0",
+      "\t// #endif",
+      "}"
+    ],
+    "description": "UTS 原生插件导出方法骨架"
+  }
+}

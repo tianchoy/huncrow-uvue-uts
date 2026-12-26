@@ -1,0 +1,41 @@
+--- a/internal/app/languages.go
++++ b/internal/app/languages.go
+@@ -77,6 +77,12 @@
+ 	if isArkTSPath(filePath) {
+ 		return arkTSLanguage()
+ 	}
++	if isUVuePath(filePath) {
++		return uvueLanguage()
++	}
++	if isUTSPath(filePath) {
++		return utsLanguage()
++	}
+ 	if isCMakePath(filePath) {
+ 		return cmakeLanguage()
+ 	}
+@@ -97,6 +103,12 @@
+ 	if isArkTSPath(filePath) {
+ 		return arkTSLanguage()
+ 	}
++	if isUVuePath(filePath) {
++		return uvueLanguage()
++	}
++	if isUTSPath(filePath) {
++		return utsLanguage()
++	}
+ 	if isCMakePath(filePath) {
+ 		return cmakeLanguage()
+ 	}
+@@ -129,6 +141,12 @@
+ 	if cmake != nil {
+ 		out = append(out, cmake)
+ 	}
++	if uvue := uvueLanguage(); uvue != nil {
++		out = append(out, uvue)
++	}
++	if uts := utsLanguage(); uts != nil {
++		out = append(out, uts)
++	}
+ 	return append(out, csvLanguage(csvtable.Comma), csvLanguage(csvtable.Tab))
+ }
+ 

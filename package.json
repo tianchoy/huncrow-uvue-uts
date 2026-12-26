@@ -1,0 +1,32 @@
+{
+  "name": "huncrow-uvue-uts",
+  "version": "1.0.0",
+  "description": "UTS (.uts) and UVue (.uvue) language support plugin for Huncrow editor (LSP intelligence, semantic highlighting, snippets, formatting, native syntax patch)",
+  "main": "src/server.js",
+  "bin": {
+    "huncrow-uvue-uts-server": "src/server.js"
+  },
+  "scripts": {
+    "start": "node src/server.js --stdio",
+    "test": "node --test tests/*.test.js",
+    "install:huncrow": "bash install.sh",
+    "uninstall:huncrow": "bash uninstall.sh"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "huncrow",
+    "uts",
+    "uvue",
+    "uni-app-x",
+    "uniapp",
+    "lsp",
+    "language-server"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "prettier": "^3.10.3",
+    "typescript": "~5.9.3"
+  }
+}
